@@ -2,7 +2,7 @@
 |SL.NO|QUESTIONS|ANSWER|OBJECTIVES|FUNCTION|CONSTRAINS|
 |-----|---------|------|----------|--------|----------|
 |01|What type of machine do you want?|Portable, User Friendly |yes|
-|02|What should be the size of machine?|2ft*2ft*2ft|||yes|
+|02|What should be the size of machine?|2ft *2ft *2ft|||yes|
 |03|What should be the weight of machine?|Max 3Kg|||yes|
 |04|What are the things you need in that kit?|cotton, ointment, scissors, bandages, thermometer, ice packs, painkiller |yes|
 |05|How the things in the kit should move?|conveyor belt||yes|
