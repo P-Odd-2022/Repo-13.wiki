@@ -10,5 +10,8 @@
 |07|Do you have any other requirements?| a wheel attached so that it can move and a handle to hold the machine |yes|
 |08|Do you want automatic or semi automatic?|semi automatic |yes|
 |09|How should the machine run?| electrical |yes|
-|10|How you want the machine to indicate when the things are finished in the kit| buzzing sound, level indication through led light up| |yes|
-|11|  
+|10|How you want the machine to indicate when the things are finished in the kit| buzzing sound, level indication through LED light up| |yes|
+|11|How much quantities do you want in the kit?|50ml ointment,1 or2 scissors,1 thermometer, 50 each bandages, icepacks, painkiller|||yes|
+|12|How you want the items in kit to be kept?| different compartments for different things |yes|
+|13|How you want the things recognized where it is kept?|numbers indicating each different things kept according to the display of items |yes|
+
