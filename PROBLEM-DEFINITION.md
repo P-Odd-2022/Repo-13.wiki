@@ -1,3 +1,6 @@
+# NEED STATEMENT:
+ ##  In the present pandemic situation an institution needs a first aid kit in laboratory which dispenses cotton, bandages, ointment etc.
+
 # QUESTIONS TO THE CLIENT:
 |SL.NO|QUESTIONS|ANSWER|OBJECTIVES|FUNCTION|CONSTRAINS|
 |-----|---------|------|----------|--------|----------|
