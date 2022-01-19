@@ -19,4 +19,15 @@
 |02| Display the response| LED screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvlx28N1V199ydbM70VzhARHmOsAcUHzFoMg&usqp=CAU)|LED light![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYARZi_5vyUDYa8s8p9LD1RNGPfHyZSjs54Q&usqp=CAU&reload=on)|Buzzer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaQv_1GY9of-d8bL620liRSpCKqkWLT-CDtA&usqp=CAU)|Speaker ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUKo2XyZ3qUXtN206EkZu-BRsp2-K0qdV9vg&usqp=CAU) |
 |03|Rotation of machine| DC Motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3WcSfpgrJT7vVd8S4cnt-cBsAPFnaL7uRtA&usqp=CAU)|Stepper motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ0jbphejQD5PZ_KzeabVZ8Z4WlRmFAOy2dg&usqp=CAU)|BLDC Motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRCBdZ8fbcXM-x06Rt3tp8c8_mCRxCuORcRw&usqp=CAU)| Servo motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK0PGeGUkvEwezpi4y6gP8N5sjE8_dAuiqeA&usqp=CAU)|
 |04| Display of items on screen| LED Screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_7v9P8G8tZitUujKzqtZnUGXkKocx0SoYSg&usqp=CAU)|LCD screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjwOg5KRolOTWPsk--0SQQ2jX4sdBsOIGd1g&usqp=CAU)|OLED screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgEYuIvnqEqTR8gCEwgKy08iCglIDWjPuiVw&usqp=CAU)| CRT screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhWw6iq75REBArCnY4RauWJswtJSjfTehxNQ&usqp=CAU)|
+
+## CONCEPT DESIGNS:
+### MODEL 1:
+![20220119_071223](https://user-images.githubusercontent.com/97141970/150050026-c1c7fb72-33b3-434e-9c16-244f5b9897ac.jpg)
+
+### MODEL 2:
+![20220119_073135](https://user-images.githubusercontent.com/97141970/150050071-556cb8d9-2edb-40e9-8bb9-cc57cb285d5e.jpg)
+
+### MODEL 3:
+![IMG-20220118-WA0020](https://user-images.githubusercontent.com/97141970/150050159-08faa6cb-7bfb-434a-85a9-4956abaaeab3.jpg)
+
                        
