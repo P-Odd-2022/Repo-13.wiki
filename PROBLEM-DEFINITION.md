@@ -40,4 +40,31 @@
 
 ## PROBLEM DEFINITION 1.1:
 
-To design a machine which is portable ,user friendly, has things like cotton, cotton buds, dettol, band-aid. It should run on electricity, to be semi-automatic, have different compartments for different items to be kept in kit. The machine should have good quality of things for better usage of it. It should be in color of white or yellow not colorful. there should be an automatic bin attached to machine.
+_To design a machine which is portable ,user friendly, has things like cotton, cotton buds, Dettol, band-aid and tablets. It should run on electricity, to be semi-automatic, have different compartments for different items to be kept in kit. The machine should have good quality of things for better usage of it. It should be in color of white or yellow not colorful. There should be an automatic bin attached to machine. The machine should be rough and tough._
+
+ ## CONSTRAINS:
+
+|SL NO|QUESTION|ANSWER|
+|-----|--------|------|
+|1|What should be the maximum size of machine?| 2ft* 2ft* 2ft|
+|2|What is the budget of machine? |max Rs 5000|
+|3|What should be the weight of machine?|not more than 6kg|
+
+## PROBLEM DEFINITION 1.2 
+
+_To design a machine which is portable, user friendly, has things like cotton, cotton buds, Dettol, band-aid and tablets. It should run on electricity , to be semi-automatic , have different compartments for different items to be kept in kit. The machine should have good quality of things for better usage of it. It should be in color of white, yellow not colorful. There should be an automatic bin attached to it. The machine should be rough and tough . The size of machine to be 2ft* 2ft* 2ft, max budget be Rs 5000, and should not weight more than 6kg._
+
+## FUNCTIONS:
+
+|SL NO| QUESTION| ANSWER|
+|-----|---------|-------|
+|1|How you want to access the things in machine? | pressing switches indicated as on LCD display manual|
+|2|How the things in the kit should move? |conveyor belt|
+|3|What are the other things you want machine should do? |Dettol dispensing, wheels attached for movement and handle to hold |
+|4|How you want the machine to alert the user when things in kit are about to finish? |Buzzing sound or LED light up|
+|5|How you want the machine to dispense dettol? | pumping mechanism|
+|6|How you want things to be dispensed?| part sorting mechanism|
+
+## PROBLEM DEFINITION 1.3:
+
+_To design a machine which is portable, user friendly, has things like cotton, cotton buds, dettol, tablets and band-aud. It should run on electricity, to be semi-automatic, have different compartments for each item in kit. It should have good quality of things for better usage of it. It should be in color of white or yellow not colorful. There should be an automatic bin attached to it. The machine to be rough and tough. The size of machine to be 2ft* 2ft* 2ft, not weight more than 6kg, and budget should not exceed Rs5000. To access the things in machine the user should press on switched indicating as given on LCD display screen. The things in kit should move on conveyor belt to be dispensed outside by part sorting mechanism. IT should dispense dettol by pumping mechanism , it may have wheels attached for movement and handle to hold. The machine should alert the user by buzzing sound or through LED light up if things in kit are about to finish._
