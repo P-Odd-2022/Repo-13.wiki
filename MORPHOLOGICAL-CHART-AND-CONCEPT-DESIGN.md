@@ -12,7 +12,7 @@
 |06| disposing the item after use | creating an automatic bin |
 
 
-# FUNCTION TREE:
+# FUNCTIONAL TREE:
 
 # MORPHOLOGICAL CHART:
 |SL.NO| SUB FUNCTION | MEANS 1| MEANS2| MEANS3| MEANS4|
