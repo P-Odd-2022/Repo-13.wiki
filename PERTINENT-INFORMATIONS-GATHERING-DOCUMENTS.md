@@ -16,5 +16,6 @@
 |2| Mani-Kare Bandage dispenser |https://youtu.be/FGaaSrMncgo |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7LUzh3_UuskcooQFNOqrU-utHidj6-KV_VA&usqp=CAU) |
 |3| Medicines vending machine | https://youtu.be/EVr_SzsRV-s |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnJyruRgRLBHNm7m2syaJo_iiafvj6NMj37g&usqp=CAU) |
 |4| Bandage cutting machine|https://youtu.be/f8J4qGtQaEE |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzOC1vco2VFwUvJQS66U0_vAO79tWpstkopw&usqp=CAU) |
+|5| Automatic bin| https://youtu.be/9yrP1CZN3Ds| ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwTTIeocioOwXuMkDoxyRslhqxSnw0qKhcmQ&usqp=CAU)|
 
 By considering these models we were able to model our machine which can be easily accessible during the time of its need.
