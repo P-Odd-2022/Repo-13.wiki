@@ -1,4 +1,4 @@
-# ESTABLISHING FUNCTION:
+![](![20220124_083852](https://user-images.githubusercontent.com/97141970/151408569-9008adc6-8e1d-4ddd-9441-d8b49d4c6b1a.jpg))# ESTABLISHING FUNCTION:
 |sl.no| Functions from user perspective| Function from designer perspective|
 |-----|--------------------------------|-----------------------------------|
 |01| accept response from user| accept response|
@@ -24,7 +24,7 @@
 
 ## CONCEPT DESIGN
 ###  MODEL 1
-
+![20220124_083852](https://user-images.githubusercontent.com/97141970/151408569-9008adc6-8e1d-4ddd-9441-d8b49d4c6b1a.jpg)
 
 
 
