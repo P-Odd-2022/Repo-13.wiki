@@ -22,5 +22,10 @@
 |03|Rotation of machine| dc motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhhl8swe8U-hn81NNFVt4e7jAMmeTuifEyVg&usqp=CAU)|  stepper motor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTTbC4XMvoNLV71SH4577H4SSNCtBcDvNeSA&usqp=CAU)| BLDC motor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaOAhh5w4Muysd9l-kIOktdaaOJBYEW8s1lw&usqp=CAU)| servo motor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd908SDGIXabv-SGn59d_NTyctDRPRFS25aA&usqp=CAU)|
 |04|Display item on screen| LCD screen ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmlYScJd4fqbjkAL0myOXA6pBxppCpST6kmg&usqp=CAU)| LED screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIX_KAasiDUGUO0XbLe0Bwop0Zxl9QIQGMMw&usqp=CAU)| OLED screen ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE3PcqE6J6XPJY2-TV8rHVQDzOZEa05gq6fg&usqp=CAU)| CRT screen![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSGKQCZtBnOQf5PduKZBdQHXc6ScUI61EuPg&usqp=CAU)|
 
+## CONCEPT DESIGN
+###  MODEL 1
+
+
+
 
 
