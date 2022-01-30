@@ -28,8 +28,8 @@
 ![20220124_083852](https://user-images.githubusercontent.com/97141970/151408569-9008adc6-8e1d-4ddd-9441-d8b49d4c6b1a.jpg)
 ### MODEL 2
 ![20220124_084843](https://user-images.githubusercontent.com/97141970/151409214-2c2b5cd9-05bb-4751-896d-375915d2f1a4.jpg)
-### MOEL 3
-![IMG-20220118-WA0020](https://user-images.githubusercontent.com/97141970/151409345-46432538-b489-471b-9674-fbbc639e6631.jpg)
+### MODEL 3
+![20220130_201545](https://user-images.githubusercontent.com/97141959/151707347-13446aab-38fa-43a5-8163-e7a4baf8f546.jpg)
 ### MODEL 4
 ![IMG-20220124-WA0038](https://user-images.githubusercontent.com/97141970/151409451-887eef0f-7e9b-43fe-be9d-7c83d67b1261.jpg)
 
