@@ -48,7 +48,30 @@ SUBSYSTEM LIST:
 |DATA|YES|-|YES|YES|
 |SPATIAL|-|YES|-|-|
 
-|
+|SELECTING ITEMS|ACCEPTING OF RESPONSE |COLLECTING ITEMS|DISPLAY OF ITEMS|INDICATION|
+|---------------|----------------------|----------------|----------------|----------|
+|MATERIALS|-|YES|-|-|
+|DATA|YES|-|YES|YES|
+|SPATIAL|-|YES|-|-|
+
+|COLLECTING ITEMS| ACCEPTING OF RESPONSE|SELECTING ITEMS|DISPLAY OF ITEMS|INDICATION|
+|----------------|----------------------|---------------|----------------|----------|
+|MATERIALS|YES|-|-|-|
+|DATA|-|YES|YES|YES|
+|SPATIAL|-|-|-|-|
+
+|DISPLAY OF ITEMS| ACCEPTING OF RESPONSE |COLLECTING ITEMS|SELECTING ITEMS|INDICATION|
+|----------------|-----------------------|----------------|-------------|----------|
+|MATERIALS| -|-|-|-|
+|DATA|YES|YES|YES|YES|
+|SPATIAL|-|YSE|-|-|
+
+|INDICATION|ACCEPTING OF RESPONSE|COLLECTING ITEMS|SELECTING ITEMS|DISPLAY OF ITEMS|
+|----------|---------------------|----------------|---------------|----------------| 
+|MATERIALS|-|YES|-|-|
+|DATA|YES|-|YES|YES|
+|SPATIAL|-|YES|-|-|
+
 
 
 
