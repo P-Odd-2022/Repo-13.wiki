@@ -17,14 +17,18 @@
 |OBJECTIVE| WEIGHT|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |---------|-------|--------|--------|--------|--------|
 |Space|04|+|Datum|++|+++|
-|Cost|08|-|Datum
-|Capacity|02
-|Installation|05
-|User friendly|04
-|Battery life|05
-|Safety|06
-|Maintenance|06
-|Sanitation|08
-|Portability|05
+|Cost|08|-|Datum|+|-|
+|Capacity|02|+|Datum|+|+|
+|Installation|05|+|Datum|+|0|
+|User friendly|04|+|Datum|-|0|
+|Battery life|05|-|Datum|++|+|
+|Safety|06|0|Datum|0|0|
+|Maintenance|06|-|Datum|+|-|
+|Sanitation|08|++|Datum|+|-|
+|Portability|05|++|Datum|0|+|
+|+ve score||41|0|47|26|
+|-ve score||19|0|4|38|
+|total||22|0|43|12|
+
 
 
