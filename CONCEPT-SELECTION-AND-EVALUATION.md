@@ -35,8 +35,7 @@
 ### DESIGN 3:
 ![20220130_201545](https://user-images.githubusercontent.com/97141959/151707347-13446aab-38fa-43a5-8163-e7a4baf8f546.jpg)
 
-
-SUBSYSTEM LIST:
+## SUBSYSTEM LIST:
 * Accepting the response 
 * Selecting items
 * Collecting items
