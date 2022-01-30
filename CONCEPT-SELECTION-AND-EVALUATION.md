@@ -30,5 +30,25 @@
 |-ve score||19|0|4|38|
 |total||22|0|43|12|
 
+## SELECTED CONCEPT:
+
+### DESIGN 3:
+
+SUBSYSTEM LIST:
+* Accepting the response 
+* Selecting items
+* Collecting items
+* Display of items
+* Indication
+
+## INTERACTION DETAILS:
+|ACCEPTING THE RESPONSE|SELECTING ITEMS|COLLECTING ITEMS|DISPLAY OF ITEMS|INDICATION|
+|----------------------|---------------|----------------|----------------|----------|
+|MATERIAL|-|YES|-|-|
+|DATA|YES|-|YES|YES|
+|SPATIAL|-|YES|-|-|
+
+|
+
 
 
