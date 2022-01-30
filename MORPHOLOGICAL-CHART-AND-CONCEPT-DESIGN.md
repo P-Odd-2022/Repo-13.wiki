@@ -13,9 +13,7 @@
 
 
 # FUNCTIONAL TREE:
-
-
-
+![20220130_223347](https://user-images.githubusercontent.com/97141970/151709557-63bcaf96-dcf7-47d6-9eef-e3e5badfe22d.jpg)
 
 # MORPHOLOGICAL CHART:
 |SL.NO| SUB FUNCTION | MEANS 1| MEANS2| MEANS3| MEANS4|
