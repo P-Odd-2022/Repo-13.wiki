@@ -29,5 +29,9 @@
 
 ## CIRCUIT DESIGN:
 ### ITEM SUBSYSTEM:
+### Band Aid:
+![Screenshot (9)](https://user-images.githubusercontent.com/97141959/156131346-388feae6-fe67-4c91-97ef-af9b1186cd2c.png)
+### Dustbin:
+![Screenshot (10)](https://user-images.githubusercontent.com/97141959/156131413-72842a63-8558-438c-a988-d45430ce133c.png)
 
 
