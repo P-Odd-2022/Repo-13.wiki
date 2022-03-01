@@ -12,7 +12,22 @@
 
 ### Dettol dispenser:
 ![Screenshot (15)](https://user-images.githubusercontent.com/97141959/156128665-4ce0ddd0-1a32-4ebf-adc8-c0a2b7aa338a.png)
+![Screenshot (16)](https://user-images.githubusercontent.com/97141959/156129698-4fc6c623-5a07-4f46-ba93-6f95dd20ca6d.png)
 
 ### Dustbin:
 ![Screenshot (14)](https://user-images.githubusercontent.com/97141959/156128717-a17fa66a-a60f-4f0a-858f-81032ccd0200.png)
+
+## FLOW CHART:
+### User Input Section:
+![Screenshot (7)](https://user-images.githubusercontent.com/97141959/156129759-fffa32a2-45f6-4844-9885-acfa8de00140.png)
+
+### Item selection Subsystem:
+![Screenshot (8)](https://user-images.githubusercontent.com/97141959/156129772-9773b4ad-0909-4cb6-b67d-2534548d8df5.png)
+
+### Item Detector Subsystem:
+![Screenshot (11)](https://user-images.githubusercontent.com/97141959/156129788-949142d9-d825-4b36-9a52-264e6b4673b3.png)
+
+## CIRCUIT DESIGN:
+### ITEM SUBSYSTEM:
+
 
