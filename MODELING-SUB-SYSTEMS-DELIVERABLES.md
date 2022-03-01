@@ -16,6 +16,11 @@
 
 ### Dustbin:
 ![Screenshot (14)](https://user-images.githubusercontent.com/97141959/156128717-a17fa66a-a60f-4f0a-858f-81032ccd0200.png)
+### Band-aid:
+FRONT VIEW:
+![Screenshot (4)](https://user-images.githubusercontent.com/97141970/156136989-d5556362-d3fa-47e8-9cfa-03142b1798b7.png)
+BACK VIEW:
+![Screenshot (2)](https://user-images.githubusercontent.com/97141970/156137030-3944e0b3-54ea-448c-b0ea-a106d264868e.png)
 
 ## FLOW CHART:
 ### User Input Section:
