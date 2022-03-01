@@ -42,3 +42,27 @@
 ### Dettol :
 ![Screenshot (17)](https://user-images.githubusercontent.com/97141959/156135230-0de8e87e-4af6-43a5-8867-c48465b06871.png)
 
+# BILL OF MATERIALS:
+|SL NO.| Parts Name| Materials with which materials is made up of| Description| Quantity required |Fabrication of the process if needed|
+|------|-----------|---------------------------------------------|------------|-------------------|------------------------------------|
+|01| Microcontroller| Arduino Mega| AT-2560| 2|-|
+|02| Micro Servo Motor|-|Tower PRO SG-90|1|-|
+|03| DC Motor|-|-|1|-|
+|04| Mini air pump DC motor|-|1|-|
+|05| Nuts| steel|12mm|12|-|joining|
+|06| Screw shaft| steel|12cm|4|joining|
+|07| Wire connector|||2||
+|08|edge bander plastic wheel beam||12mm|1||
+|09|pulley|plastic|12mm|2||
+|10|syringe tube|||1||
+|11|battery|||2||
+|12|switch|||2||
+|13|buzzer|||1||
+|14|springs mini|||2||
+|15|ir sensor|||1||
+|16|ultra sonic sensor|||1||
+|17| Dustbin full body material|
+|18|main body material|
+|19| Two channel relay module|||1||
+|20| adapter||12 V|1||
+
