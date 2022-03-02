@@ -68,7 +68,7 @@
 |15|ir sensor|||1||
 |16|ultra sonic sensor|||1||
 |17| internal parts  body material| acrylic material|
-|18|main body material| foam sheet|90cm*60cm*50cm|5|cutting joining|
+|18|main body material| foam sheet|90cm* 60cm* 50cm|5|cutting joining|
 |19| Two channel relay module|||1||
 |20| adapter||12 V|1||
 
