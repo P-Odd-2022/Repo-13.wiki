@@ -25,8 +25,8 @@
 
 ### BACK VIEW:
 ![Screenshot (2)](https://user-images.githubusercontent.com/97141970/156137030-3944e0b3-54ea-448c-b0ea-a106d264868e.png)
-
-
+### FULL MODEL INTEGRATION:
+![Screenshot (19)](https://user-images.githubusercontent.com/97141959/156306064-8383d18f-32ca-44ae-adbd-22c45e83196b.png)
 
 ## FLOW CHART:
 ### User Input Section:
