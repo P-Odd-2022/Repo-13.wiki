@@ -50,24 +50,22 @@
 # BILL OF MATERIALS:
 |SL NO.| Parts Name| Materials with which materials is made up of| Description| Quantity required |Fabrication of the process if needed|
 |------|-----------|---------------------------------------------|------------|-------------------|------------------------------------|
-|01| Microcontroller| Arduino Mega| AT-2560| 2|-|
-|02| Micro Servo Motor|-|Tower PRO SG-90|1|-|
-|03| DC Motor|-|-|1|-|
-|04| Mini air pump DC motor|-|1|-|
-|05| Nuts| steel|12mm|12|-|joining|
-|06| Screw shaft| steel|12cm|4|joining|
-|07| Wire connector|||2||
-|08|edge bander plastic wheel beam||12mm|1||
-|09|pulley|plastic|12mm|2||
-|10|syringe tube|||1||
-|11|battery|||2||
-|12|switch|||2||
-|13|buzzer|||1||
-|14|springs mini|||2||
-|15|ir sensor|||1||
-|16|ultra sonic sensor|||1||
-|17| internal parts  body material| acrylic material|
-|18|main body material| foam sheet|90cm* 60cm* 50cm|5|cutting joining|
-|19| Two channel relay module|||1||
-|20| adapter||12 V|1||
+|01|Microcontroller| Arduino Mega| AT-2560| 2|-|
+|02|Micro Servo Motor|-|Tower PRO SG-90|1|-|
+|03|DC Motor|-|-|1|-|
+|04|Mini air pump DC motor|-|1|-|
+|05|Nuts| steel|12mm|12|-|joining|
+|06|Screw shaft| steel|12cm|4|joining|
+|07|Wire connector|||2||
+|08|Edge bander plastic wheel beam||12mm|1||
+|09|Pulley|plastic|12mm|2||
+|10|Syringe tube|||1||
+|11|Battery||9V|2||
+|12|Buzzer|||1||
+|13|Springs mini|||2||
+|14|IR sensor|||2||
+|15|Internal parts  body material| acrylic material|
+|16|Main body material| foam sheet and acrylic|50cm* 50cm* 30cm|5|cutting joining|
+|17|Two channel relay module|||1||
+|18|Adapter||12 V|1||
 
