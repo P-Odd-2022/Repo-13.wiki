@@ -57,7 +57,7 @@
 |05|Nuts| steel|3mm|12|-|joining|
 |06|Screw shaft| steel|3mm|4|joining|
 |07|Wire connector|||2||
-|08|Edge bander plastic wheel beam||3mmmm|1||
+|08|Edge bander plastic wheel beam||3mm|1||
 |09|Pulley|plastic|3mm|2||
 |10|Syringe tube|||1||
 |11|Battery ||9V|2|
