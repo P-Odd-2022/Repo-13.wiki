@@ -53,18 +53,18 @@
 |01|Microcontroller| Arduino Mega| AT-2560| 2|-|
 |02|Micro Servo Motor|-|Tower PRO SG-90|1|-|
 |03|DC Motor|-|-|1|-|
-|04|Mini air pump DC motor|-|1|-|
-|05|Nuts| steel|12mm|12|-|joining|
-|06|Screw shaft| steel|12cm|4|joining|
+|04|Mini air pump DC motor|-||1|-|
+|05|Nuts| steel|3mm|12|-|joining|
+|06|Screw shaft| steel|3mm|4|joining|
 |07|Wire connector|||2||
-|08|Edge bander plastic wheel beam||12mm|1||
-|09|Pulley|plastic|12mm|2||
+|08|Edge bander plastic wheel beam||3mmmm|1||
+|09|Pulley|plastic|3mm|2||
 |10|Syringe tube|||1||
-|11|Battery||9V|2||
-|12|Buzzer|||1||
+|11|Battery ||9V|2|
+|12|Ultrasonic sensor|||1|
 |13|Springs mini|||2||
-|14|IR sensor|||2||
-|15|Internal parts  body material| acrylic material|
+|14|IR sensor|||1||
+|15|Internal parts  body material| foam sheet material|
 |16|Main body material| foam sheet and acrylic|50cm* 50cm* 30cm|5|cutting joining|
 |17|Two channel relay module|||1||
 |18|Adapter||12 V|1||
