@@ -16,6 +16,7 @@
 
 ### Dustbin:
 ![Screenshot (14)](https://user-images.githubusercontent.com/97141959/156128717-a17fa66a-a60f-4f0a-858f-81032ccd0200.png)
+
 ### Band-aid:
 ### FRONT VIEW:
 ![Screenshot (4)](https://user-images.githubusercontent.com/97141970/156136989-d5556362-d3fa-47e8-9cfa-03142b1798b7.png)
@@ -41,8 +42,11 @@
 ![Screenshot (9)](https://user-images.githubusercontent.com/97141959/156131346-388feae6-fe67-4c91-97ef-af9b1186cd2c.png)
 ### Dustbin:
 ![Screenshot (10)](https://user-images.githubusercontent.com/97141959/156131413-72842a63-8558-438c-a988-d45430ce133c.png)
-### Dettol :
-![Screenshot (17)](https://user-images.githubusercontent.com/97141959/156135230-0de8e87e-4af6-43a5-8867-c48465b06871.png)
+### Tablet and cotton dispenser:
+![Screenshot (30)](https://user-images.githubusercontent.com/97141959/161410042-e7675756-93db-459d-bc4f-b0b99fee33df.png)
+### Integration:
+![Screenshot (31)](https://user-images.githubusercontent.com/97141959/161410050-bf433542-48bb-4047-9163-11f214ccdfd1.png)
+
 
 # BILL OF MATERIALS:
 |SL NO.| Parts Name| Materials with which materials is made up of| Description| Quantity required |Fabrication of the process if needed|
