@@ -53,20 +53,16 @@
 |------|-----------|---------------------------------------------|------------|-------------------|------------------------------------|
 |01|Microcontroller| Arduino Mega| AT-2560| 2|-|
 |02|Micro Servo Motor|-|Tower PRO SG-90|1|-|
-|03|DC Motor|-|-|1|-|
-|04|Mini air pump DC motor|-||1|-|
-|05|Nuts| steel|3mm|12|-|joining|
-|06|Screw shaft| steel|3mm|4|joining|
-|07|Wire connector|||2||
-|08|Edge bander plastic wheel beam||3mm|1||
-|09|Pulley|plastic|3mm|2||
-|10|Syringe tube|||1||
-|11|Battery ||9V|2|
-|12|Ultrasonic sensor|||1|
-|13|Springs mini|||2||
-|14|IR sensor|||1||
-|15|Internal parts  body material| foam sheet material|
-|16|Main body material| foam sheet and acrylic|50cm* 50cm* 30cm|5|cutting joining|
-|17|Two channel relay module|||1||
-|18|Adapter||12 V|1||
+|03|DC Motor|-|10 rpm|1|-|
+|04|Nuts |steel|4mm|30|-|joining|
+|05|Screw shaft| steel|6mm|4|joining|
+|06|Wire connector|||2||
+|07|Edge bander plastic wheel beam||3mm|1||
+|08|Pulley|plastic|3mm|2||
+|09|Battery ||9V|2|
+|10|IR sensor|||1||
+|11|Internal parts  body material| foam sheet material|8mm and 3mm and 4mm|2ft *2ft *2ft|cutting and joining|
+|12|Main body material| foam sheet and acrylic|50cm* 50cm* 30cm|5|cutting joining|
+|13|Two channel relay module|||1||
+|14|Adapter||12 V|1||
 
