@@ -6,15 +6,11 @@ g-acceleration due to gravity
 D-diameter.
 
 ## Subsystems
-1.### Dettol dispenser:
-  mini air pump  DC motor =9v,
-  battery=9v 
-
-2.### Dustbin:
+1.### Dustbin:
  servo motor=5v, 650mA
  T=9*.27=2.5kgcm^-1
 
-3### .Band-aid:
+2.### .Band-aid:
   DC motor=10rpm
   Arduino=5v
   2 channel relay module=5v and 10A
@@ -24,7 +20,7 @@ D-diameter.
 with FOS,
 T=9kg/cm
 
-For our course project we are using 1servo ,2 Arduino ,1 2channel  relay module of 5v and adapter of 12v, 2 9V Battery.
+For our course project we are using 3servo ,2 Arduino ,1 2channel  relay module of 5v and adapter of 12v, 2 9V Battery.
   
 
   
