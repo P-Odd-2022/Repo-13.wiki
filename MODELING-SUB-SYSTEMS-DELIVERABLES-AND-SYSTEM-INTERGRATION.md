@@ -9,9 +9,6 @@
 ### Back View:
 ![Screenshot (13)](https://user-images.githubusercontent.com/97141959/156128645-690fa2a2-6534-4768-b545-819e3e7f884e.png)
 
-![Screenshot_20220301-212523_Video Player](https://user-images.githubusercontent.com/97141959/156203392-daa075bd-a3c7-4471-aeb3-cad32c806ea4.jpg)
-
-![Screenshot_20220301-212546_Video Player](https://user-images.githubusercontent.com/97141959/156203410-0515ad1e-96b0-4b67-b910-53027d80e81e.jpg)
 
 ### Dettol dispenser:
 ![Screenshot (15)](https://user-images.githubusercontent.com/97141959/156128665-4ce0ddd0-1a32-4ebf-adc8-c0a2b7aa338a.png)
