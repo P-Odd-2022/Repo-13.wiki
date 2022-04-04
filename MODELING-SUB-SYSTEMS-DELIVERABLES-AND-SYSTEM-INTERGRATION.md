@@ -43,7 +43,7 @@
 ### Dustbin:
 ![Screenshot (10)](https://user-images.githubusercontent.com/97141959/156131413-72842a63-8558-438c-a988-d45430ce133c.png)
 ### Tablet and cotton dispenser:
-![Screenshot (30)](https://user-images.githubusercontent.com/97141959/161410042-e7675756-93db-459d-bc4f-b0b99fee33df.png)
+
 ### Integration:
 ![Screenshot (31)](https://user-images.githubusercontent.com/97141959/161410050-bf433542-48bb-4047-9163-11f214ccdfd1.png)
 
