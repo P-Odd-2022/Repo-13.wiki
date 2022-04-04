@@ -11,8 +11,10 @@
 
 
 ### Dettol dispenser:
-![Screenshot (15)](https://user-images.githubusercontent.com/97141959/156128665-4ce0ddd0-1a32-4ebf-adc8-c0a2b7aa338a.png)
-![Screenshot (16)](https://user-images.githubusercontent.com/97141959/156129698-4fc6c623-5a07-4f46-ba93-6f95dd20ca6d.png)
+![Screenshot (33)](https://user-images.githubusercontent.com/97141959/161502731-138c34f2-5a09-4aaa-9e6f-0a680ee972d8.png)
+
+### Tablet and Cotton dispenser:
+![Screenshot (34)](https://user-images.githubusercontent.com/97141959/161502788-3175b8a2-eabd-4b76-b93c-2d1ad89d00da.png)
 
 ### Dustbin:
 ![Screenshot (14)](https://user-images.githubusercontent.com/97141959/156128717-a17fa66a-a60f-4f0a-858f-81032ccd0200.png)
