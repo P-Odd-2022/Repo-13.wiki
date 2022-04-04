@@ -3,13 +3,6 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcALj0X5lVGx8h8BKAlNYfMKfUpl0ULMPZQg&usqp=CAU)
 
 ## Item Selection subsystem:
-### Front view:
-![Screenshot (12)](https://user-images.githubusercontent.com/97141959/156128621-44f94b06-aa34-43f7-b0f6-3c7029857beb.png)
-
-### Back View:
-![Screenshot (13)](https://user-images.githubusercontent.com/97141959/156128645-690fa2a2-6534-4768-b545-819e3e7f884e.png)
-
-
 ### Dettol dispenser:
 ![Screenshot (33)](https://user-images.githubusercontent.com/97141959/161502731-138c34f2-5a09-4aaa-9e6f-0a680ee972d8.png)
 
@@ -25,8 +18,10 @@
 
 ### BACK VIEW:
 ![Screenshot (2)](https://user-images.githubusercontent.com/97141970/156137030-3944e0b3-54ea-448c-b0ea-a106d264868e.png)
+
 ### FULL MODEL INTEGRATION:
-![Screenshot (19)](https://user-images.githubusercontent.com/97141959/156306064-8383d18f-32ca-44ae-adbd-22c45e83196b.png)
+![Screenshot (9)](https://user-images.githubusercontent.com/97141970/161503513-be18a699-f54d-4179-8041-65e93d290722.png)
+
 
 ## FLOW CHART:
 ### User Input Section:
